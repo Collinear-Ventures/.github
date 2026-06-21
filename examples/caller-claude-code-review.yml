@@ -1,0 +1,11 @@
+# Drop into a consumer repo at: .github/workflows/claude-code-review.yml
+name: Claude Code Review
+
+on:
+  pull_request:
+    types: [opened, synchronize, ready_for_review, reopened]
+
+jobs:
+  review:
+    uses: collinear-ventures/.github/.github/workflows/claude-code-review.yml@main
+    secrets: inherit
